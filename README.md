@@ -1,8 +1,9 @@
-- 👋 Hi, I’m @KamalKhodairr
-- 🌐 Specialties: Backend Development, API Design, Database Management
-- 💻 Proficient in: Python, Django, RESTful APIs, MySQL
-- 🛠 Tools I use: Git, Docker
-- 💡 Interests: Open-source projects, DevOps, Ecommerce solutions
-- 📫 Reach me at: [kamalkhodair66@gmail.com] | [https://www.linkedin.com/in/kamal-khodair/]
+# Kamal Khodair
 
-I have experience working with various frameworks and tools, and I’m always excited to learn new technologies and improve my craft.
+I work in customer support, and I have for almost 3 years. Most recently I handled escalated billing cases: auto-renewal charges, refund requests outside the refund window, and customers who did not recognise a charge.
+
+I also built a Supabase database that tracks orders, payments and customers for a small online store.
+
+I am not a backend developer. I know HTML, CSS, basic JavaScript and Shopify, and I am learning SQL.
+
+[LinkedIn](https://www.linkedin.com/in/kamal-khodair/)
